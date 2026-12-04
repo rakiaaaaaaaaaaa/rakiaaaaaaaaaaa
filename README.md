@@ -48,57 +48,28 @@ My interests lie in developing reliable, interpretable, and data-driven AI syste
   <img src="https://img.shields.io/badge/Machine_Learning-2E86C1?style=flat-square"/>
 </p>
 
+
 ## Technical Skills
 
-### Programming Languages
+| Category | Technologies & Tools |
+|:---|:---|
+| **Programming Languages** | Python, JavaScript, SQL, Java |
+| **Machine Learning** | Scikit-learn, XGBoost, LightGBM, CatBoost, Feature Engineering, Model Evaluation |
+| **Deep Learning** | PyTorch, TensorFlow, Keras, CNNs, LSTM, Transformers, U-Net |
+| **Medical Imaging** | 3D MRI, Image Segmentation, Image Classification, Medical Image Analysis, Image Preprocessing, Data Augmentation |
+| **Computer Vision** | OpenCV, Image Processing, Object Detection, Image Segmentation |
+| **Explainable AI** | SHAP, LIME, Model Interpretability, Feature Importance |
+| **NLP & Generative AI** | NLP, LLMs, RAG, Transformers, AI Agents |
+| **Data Science** | Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis, Statistical Analysis |
+| **Data Visualization** | Power BI, Tableau, Matplotlib, Seaborn |
+| **Backend Development** | Django, Django REST Framework, Flask |
+| **Frontend Development** | HTML, CSS, JavaScript, React, Tailwind CSS |
+| **Mobile Development** | Flutter, Dart |
+| **Databases** | SQL, SQLite, MongoDB |
+| **DevOps & Version Control** | Git, GitHub, Docker |
+| **Design & Documentation** | Figma, LaTeX |
+| **Development Tools** | VS Code, Claude CLI |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-</p>
-
-### Machine Learning & Deep Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square"/>
-  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/U--Net-5C6BC0?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LSTM-7E57C2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/NLP-00897B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
-</p>
-
-### Data Science & Visualization
-
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SHAP-4CAF50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LIME-009688?style=flat-square"/>
-</p>
-
-### Web & Application Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flask,react,tailwind,flutter"/>
-  <img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white"/>
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,latex,figma,vscode"/>
-  <img src="https://img.shields.io/badge/Claude_CLI-D97757?style=flat-square&logo=claude&logoColor=white"/>
-</p>
 
 ---
 
