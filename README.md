@@ -136,22 +136,7 @@ My interests lie in developing reliable, interpretable, and data-driven AI syste
 
 ---
 
-## GitHub Statistics
 
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-</a>
-<a href="https://github.com/YOUR_USERNAME">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-</a>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
